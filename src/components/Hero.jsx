@@ -14,10 +14,6 @@ export default function Hero({ onExploreCatalog, onContactUs }) {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white py-16">
           
           {/* Top Tagline */}
-          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/15 backdrop-blur-md border border-white/20 text-emerald-200 text-xs md:text-sm font-semibold mb-6">
-            <Sparkles className="w-4 h-4 text-emerald-300" />
-            <span>Koleksi Tanaman Hias Alami & Estetis</span>
-          </div>
 
           {/* Main Title */}
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-black font-heading tracking-tight leading-tight mb-6 drop-shadow-md">
